@@ -4,6 +4,7 @@ import * as Accordion from '@radix-ui/react-accordion';
 import { Instagram, Facebook, Phone, MapPin, ChevronDown, CreditCard, Smartphone, DollarSign } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import beforeImage1 from '../imports/ChatGPT_Image_May_11__2026__10_14_02_PM.png';
 import afterImage1 from '../imports/ChatGPT_Image_May_11__2026__10_14_07_PM.png';
 import browLaminationBefore from '../imports/Brow_lamination_Antes.png';
@@ -793,6 +794,7 @@ export default function App() {
           transition: transform 0.3s ease-out;
         }
       `}</style>
+      <SpeedInsights />
     </div>
   );
 }
